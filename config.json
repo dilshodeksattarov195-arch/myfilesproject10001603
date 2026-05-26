@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerdncrypt",
+        "uuid": 1726431,
+        "checksum": "50hd4"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
